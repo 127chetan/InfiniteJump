@@ -1,0 +1,612 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		5BE9CC862F5FC04000886AEB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CC852F5FC04000886AEB /* AppDelegate.swift */; };
+		5BE9CC882F5FC04000886AEB /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 5BE9CC872F5FC04000886AEB /* GameScene.sks */; };
+		5BE9CC8A2F5FC04000886AEB /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = 5BE9CC892F5FC04000886AEB /* Actions.sks */; };
+		5BE9CC8C2F5FC04000886AEB /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CC8B2F5FC04000886AEB /* GameScene.swift */; };
+		5BE9CC8E2F5FC04000886AEB /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CC8D2F5FC04000886AEB /* GameViewController.swift */; };
+		5BE9CC912F5FC04000886AEB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5BE9CC8F2F5FC04000886AEB /* Main.storyboard */; };
+		5BE9CC932F5FC04400886AEB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 5BE9CC922F5FC04400886AEB /* Assets.xcassets */; };
+		5BE9CC962F5FC04400886AEB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 5BE9CC942F5FC04400886AEB /* LaunchScreen.storyboard */; };
+		5BE9CCA02F5FC04500886AEB /* InfiniteJumpTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CC9F2F5FC04500886AEB /* InfiniteJumpTests.swift */; };
+		5BE9CCAA2F5FC04500886AEB /* InfiniteJumpUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CCA92F5FC04500886AEB /* InfiniteJumpUITests.swift */; };
+		5BE9CCAC2F5FC04500886AEB /* InfiniteJumpUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CCAB2F5FC04500886AEB /* InfiniteJumpUITestsLaunchTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5BE9CC9C2F5FC04500886AEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5BE9CC7A2F5FC04000886AEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5BE9CC812F5FC04000886AEB;
+			remoteInfo = InfiniteJump;
+		};
+		5BE9CCA62F5FC04500886AEB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5BE9CC7A2F5FC04000886AEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5BE9CC812F5FC04000886AEB;
+			remoteInfo = InfiniteJump;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		5BE9CC822F5FC04000886AEB /* InfiniteJump.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InfiniteJump.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BE9CC852F5FC04000886AEB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		5BE9CC872F5FC04000886AEB /* GameScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = GameScene.sks; sourceTree = "<group>"; };
+		5BE9CC892F5FC04000886AEB /* Actions.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Actions.sks; sourceTree = "<group>"; };
+		5BE9CC8B2F5FC04000886AEB /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		5BE9CC8D2F5FC04000886AEB /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		5BE9CC902F5FC04000886AEB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		5BE9CC922F5FC04400886AEB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		5BE9CC952F5FC04400886AEB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		5BE9CC9B2F5FC04500886AEB /* InfiniteJumpTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = InfiniteJumpTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BE9CC9F2F5FC04500886AEB /* InfiniteJumpTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfiniteJumpTests.swift; sourceTree = "<group>"; };
+		5BE9CCA52F5FC04500886AEB /* InfiniteJumpUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = InfiniteJumpUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5BE9CCA92F5FC04500886AEB /* InfiniteJumpUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfiniteJumpUITests.swift; sourceTree = "<group>"; };
+		5BE9CCAB2F5FC04500886AEB /* InfiniteJumpUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InfiniteJumpUITestsLaunchTests.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5BE9CC7F2F5FC04000886AEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BE9CC982F5FC04500886AEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BE9CCA22F5FC04500886AEB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		5BE9CC792F5FC04000886AEB = {
+			isa = PBXGroup;
+			children = (
+				5BE9CC842F5FC04000886AEB /* InfiniteJump */,
+				5BE9CC9E2F5FC04500886AEB /* InfiniteJumpTests */,
+				5BE9CCA82F5FC04500886AEB /* InfiniteJumpUITests */,
+				5BE9CC832F5FC04000886AEB /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		5BE9CC832F5FC04000886AEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5BE9CC822F5FC04000886AEB /* InfiniteJump.app */,
+				5BE9CC9B2F5FC04500886AEB /* InfiniteJumpTests.xctest */,
+				5BE9CCA52F5FC04500886AEB /* InfiniteJumpUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5BE9CC842F5FC04000886AEB /* InfiniteJump */ = {
+			isa = PBXGroup;
+			children = (
+				5BE9CC852F5FC04000886AEB /* AppDelegate.swift */,
+				5BE9CC872F5FC04000886AEB /* GameScene.sks */,
+				5BE9CC892F5FC04000886AEB /* Actions.sks */,
+				5BE9CC8B2F5FC04000886AEB /* GameScene.swift */,
+				5BE9CC8D2F5FC04000886AEB /* GameViewController.swift */,
+				5BE9CC8F2F5FC04000886AEB /* Main.storyboard */,
+				5BE9CC922F5FC04400886AEB /* Assets.xcassets */,
+				5BE9CC942F5FC04400886AEB /* LaunchScreen.storyboard */,
+			);
+			path = InfiniteJump;
+			sourceTree = "<group>";
+		};
+		5BE9CC9E2F5FC04500886AEB /* InfiniteJumpTests */ = {
+			isa = PBXGroup;
+			children = (
+				5BE9CC9F2F5FC04500886AEB /* InfiniteJumpTests.swift */,
+			);
+			path = InfiniteJumpTests;
+			sourceTree = "<group>";
+		};
+		5BE9CCA82F5FC04500886AEB /* InfiniteJumpUITests */ = {
+			isa = PBXGroup;
+			children = (
+				5BE9CCA92F5FC04500886AEB /* InfiniteJumpUITests.swift */,
+				5BE9CCAB2F5FC04500886AEB /* InfiniteJumpUITestsLaunchTests.swift */,
+			);
+			path = InfiniteJumpUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5BE9CC812F5FC04000886AEB /* InfiniteJump */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BE9CCAF2F5FC04500886AEB /* Build configuration list for PBXNativeTarget "InfiniteJump" */;
+			buildPhases = (
+				5BE9CC7E2F5FC04000886AEB /* Sources */,
+				5BE9CC7F2F5FC04000886AEB /* Frameworks */,
+				5BE9CC802F5FC04000886AEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InfiniteJump;
+			productName = InfiniteJump;
+			productReference = 5BE9CC822F5FC04000886AEB /* InfiniteJump.app */;
+			productType = "com.apple.product-type.application";
+		};
+		5BE9CC9A2F5FC04500886AEB /* InfiniteJumpTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BE9CCB22F5FC04500886AEB /* Build configuration list for PBXNativeTarget "InfiniteJumpTests" */;
+			buildPhases = (
+				5BE9CC972F5FC04500886AEB /* Sources */,
+				5BE9CC982F5FC04500886AEB /* Frameworks */,
+				5BE9CC992F5FC04500886AEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5BE9CC9D2F5FC04500886AEB /* PBXTargetDependency */,
+			);
+			name = InfiniteJumpTests;
+			productName = InfiniteJumpTests;
+			productReference = 5BE9CC9B2F5FC04500886AEB /* InfiniteJumpTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		5BE9CCA42F5FC04500886AEB /* InfiniteJumpUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5BE9CCB52F5FC04500886AEB /* Build configuration list for PBXNativeTarget "InfiniteJumpUITests" */;
+			buildPhases = (
+				5BE9CCA12F5FC04500886AEB /* Sources */,
+				5BE9CCA22F5FC04500886AEB /* Frameworks */,
+				5BE9CCA32F5FC04500886AEB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5BE9CCA72F5FC04500886AEB /* PBXTargetDependency */,
+			);
+			name = InfiniteJumpUITests;
+			productName = InfiniteJumpUITests;
+			productReference = 5BE9CCA52F5FC04500886AEB /* InfiniteJumpUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5BE9CC7A2F5FC04000886AEB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					5BE9CC812F5FC04000886AEB = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					5BE9CC9A2F5FC04500886AEB = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 5BE9CC812F5FC04000886AEB;
+					};
+					5BE9CCA42F5FC04500886AEB = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = 5BE9CC812F5FC04000886AEB;
+					};
+				};
+			};
+			buildConfigurationList = 5BE9CC7D2F5FC04000886AEB /* Build configuration list for PBXProject "InfiniteJump" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 5BE9CC792F5FC04000886AEB;
+			productRefGroup = 5BE9CC832F5FC04000886AEB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5BE9CC812F5FC04000886AEB /* InfiniteJump */,
+				5BE9CC9A2F5FC04500886AEB /* InfiniteJumpTests */,
+				5BE9CCA42F5FC04500886AEB /* InfiniteJumpUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5BE9CC802F5FC04000886AEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BE9CC912F5FC04000886AEB /* Main.storyboard in Resources */,
+				5BE9CC882F5FC04000886AEB /* GameScene.sks in Resources */,
+				5BE9CC932F5FC04400886AEB /* Assets.xcassets in Resources */,
+				5BE9CC962F5FC04400886AEB /* LaunchScreen.storyboard in Resources */,
+				5BE9CC8A2F5FC04000886AEB /* Actions.sks in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BE9CC992F5FC04500886AEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BE9CCA32F5FC04500886AEB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		5BE9CC7E2F5FC04000886AEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BE9CC8C2F5FC04000886AEB /* GameScene.swift in Sources */,
+				5BE9CC8E2F5FC04000886AEB /* GameViewController.swift in Sources */,
+				5BE9CC862F5FC04000886AEB /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BE9CC972F5FC04500886AEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BE9CCA02F5FC04500886AEB /* InfiniteJumpTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5BE9CCA12F5FC04500886AEB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BE9CCAC2F5FC04500886AEB /* InfiniteJumpUITestsLaunchTests.swift in Sources */,
+				5BE9CCAA2F5FC04500886AEB /* InfiniteJumpUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5BE9CC9D2F5FC04500886AEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5BE9CC812F5FC04000886AEB /* InfiniteJump */;
+			targetProxy = 5BE9CC9C2F5FC04500886AEB /* PBXContainerItemProxy */;
+		};
+		5BE9CCA72F5FC04500886AEB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5BE9CC812F5FC04000886AEB /* InfiniteJump */;
+			targetProxy = 5BE9CCA62F5FC04500886AEB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		5BE9CC8F2F5FC04000886AEB /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				5BE9CC902F5FC04000886AEB /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		5BE9CC942F5FC04400886AEB /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				5BE9CC952F5FC04400886AEB /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		5BE9CCAD2F5FC04500886AEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		5BE9CCAE2F5FC04500886AEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5BE9CCB02F5FC04500886AEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = InfiniteJump.InfiniteJump;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		5BE9CCB12F5FC04500886AEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIStatusBarHidden = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = InfiniteJump.InfiniteJump;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		5BE9CCB32F5FC04500886AEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = InfiniteJump.InfiniteJumpTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/InfiniteJump.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/InfiniteJump";
+			};
+			name = Debug;
+		};
+		5BE9CCB42F5FC04500886AEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = InfiniteJump.InfiniteJumpTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/InfiniteJump.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/InfiniteJump";
+			};
+			name = Release;
+		};
+		5BE9CCB62F5FC04500886AEB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = InfiniteJump.InfiniteJumpUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = InfiniteJump;
+			};
+			name = Debug;
+		};
+		5BE9CCB72F5FC04500886AEB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = InfiniteJump.InfiniteJumpUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = InfiniteJump;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5BE9CC7D2F5FC04000886AEB /* Build configuration list for PBXProject "InfiniteJump" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BE9CCAD2F5FC04500886AEB /* Debug */,
+				5BE9CCAE2F5FC04500886AEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BE9CCAF2F5FC04500886AEB /* Build configuration list for PBXNativeTarget "InfiniteJump" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BE9CCB02F5FC04500886AEB /* Debug */,
+				5BE9CCB12F5FC04500886AEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BE9CCB22F5FC04500886AEB /* Build configuration list for PBXNativeTarget "InfiniteJumpTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BE9CCB32F5FC04500886AEB /* Debug */,
+				5BE9CCB42F5FC04500886AEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5BE9CCB52F5FC04500886AEB /* Build configuration list for PBXNativeTarget "InfiniteJumpUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5BE9CCB62F5FC04500886AEB /* Debug */,
+				5BE9CCB72F5FC04500886AEB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5BE9CC7A2F5FC04000886AEB /* Project object */;
+}
