@@ -16,10 +16,21 @@ class GameScene: SKScene {
     
     override func didMove(to view: SKView) {
 
+        // Enable physics for the scene (gravity)
+        self.physicsWorld.gravity = CGVector(dx: 0, dy: -9.8)
+        self.physicsBody = SKPhysicsBody(edgeLoopFrom: self.frame)
+        
         self.backgroundColor = .black
-
+        
+        let platform = SKSpriteNode(color: .brown, size: CGSize(width: 200, height: 20))
+        platform.position = CGPoint(x: frame.midX, y: frame.midY - 150)
+        platform.physicsBody = SKPhysicsBody(rectangleOf: platform.size)
+        platform.physicsBody?.isDynamic = false  // Platform stays still
+        
         player = SKSpriteNode(color: .green, size: CGSize(width: 60, height: 60))
         player.position = CGPoint(x: frame.midX, y: frame.midY)
+        player.physicsBody = SKPhysicsBody(rectangleOf: player.size)
+        player.physicsBody?.allowsRotation = false  // Don’t spin when landing
 
         addChild(player)
     }
