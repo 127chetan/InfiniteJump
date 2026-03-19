@@ -1,87 +1,128 @@
-//
-//  GameScene.swift
-//  InfiniteJump
-//
-//  Created by Chetan Bhatia on 3/9/26.
-//
-
 import SpriteKit
-import GameplayKit
 
-class GameScene: SKScene {
-    
+struct PhysicsCategory {
+    static let player: UInt32 = 0x1 << 0
+    static let platform: UInt32 = 0x1 << 1
+}
+
+class GameScene: SKScene, SKPhysicsContactDelegate {
+
     var player: SKSpriteNode!
-    private var label : SKLabelNode?
-    private var spinnyNode : SKShapeNode?
-    
+    var lastPlatformY: CGFloat = 150
+
     override func didMove(to view: SKView) {
 
-        // Enable physics for the scene (gravity)
-        self.physicsWorld.gravity = CGVector(dx: 0, dy: -9.8)
-        self.physicsBody = SKPhysicsBody(edgeLoopFrom: self.frame)
+        backgroundColor = .black
         
-        self.backgroundColor = .black
+        physicsWorld.contactDelegate = self
+        physicsWorld.gravity = CGVector(dx: 0, dy: -9.8)
+
+        // PLAYER
+        player = SKSpriteNode(color: .green, size: CGSize(width: 40, height: 40))
+        player.position = CGPoint(x: frame.midX, y: 400)
         
-        let platform = SKSpriteNode(color: .brown, size: CGSize(width: 200, height: 20))
-        platform.position = CGPoint(x: frame.midX, y: frame.midY - 150)
-        platform.physicsBody = SKPhysicsBody(rectangleOf: platform.size)
-        platform.physicsBody?.isDynamic = false  // Platform stays still
-        
-        player = SKSpriteNode(color: .green, size: CGSize(width: 60, height: 60))
-        player.position = CGPoint(x: frame.midX, y: frame.midY)
         player.physicsBody = SKPhysicsBody(rectangleOf: player.size)
-        player.physicsBody?.allowsRotation = false  // Don’t spin when landing
+        player.physicsBody?.allowsRotation = false
+        
+        player.physicsBody?.categoryBitMask = PhysicsCategory.player
+        player.physicsBody?.collisionBitMask = PhysicsCategory.platform
+        player.physicsBody?.contactTestBitMask = PhysicsCategory.platform
 
         addChild(player)
-    }
-    
-    
-    func touchDown(atPoint pos : CGPoint) {
-        if let n = self.spinnyNode?.copy() as! SKShapeNode? {
-            n.position = pos
-            n.strokeColor = SKColor.green
-            self.addChild(n)
+
+        // STARTING PLATFORMS
+        for _ in 0..<6 {
+            spawnPlatform()
         }
     }
-    
-    func touchMoved(toPoint pos : CGPoint) {
-        if let n = self.spinnyNode?.copy() as! SKShapeNode? {
-            n.position = pos
-            n.strokeColor = SKColor.blue
-            self.addChild(n)
-        }
-    }
-    
-    func touchUp(atPoint pos : CGPoint) {
-        if let n = self.spinnyNode?.copy() as! SKShapeNode? {
-            n.position = pos
-            n.strokeColor = SKColor.red
-            self.addChild(n)
-        }
-    }
-    
-    override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent?) {
-        if let label = self.label {
-            label.run(SKAction.init(named: "Pulse")!, withKey: "fadeInOut")
-        }
+
+    func spawnPlatform() {
+
+        let platform = SKSpriteNode(color: .brown, size: CGSize(width: 120, height: 20))
+
+        let x = CGFloat.random(in: 60...(frame.width - 60))
+        let y = lastPlatformY
+
+        platform.position = CGPoint(x: x, y: y)
+
+        platform.physicsBody = SKPhysicsBody(rectangleOf: platform.size)
+        platform.physicsBody?.isDynamic = false
         
-        for t in touches { self.touchDown(atPoint: t.location(in: self)) }
+        platform.physicsBody?.categoryBitMask = PhysicsCategory.platform
+        platform.physicsBody?.collisionBitMask = PhysicsCategory.player
+
+        addChild(platform)
+
+        lastPlatformY += CGFloat.random(in: 120...180)
     }
-    
+
+    func didBegin(_ contact: SKPhysicsContact) {
+
+        guard contact.bodyA.node == player || contact.bodyB.node == player else {
+            return
+        }
+
+        guard let platform = (contact.bodyA.node == player ? contact.bodyB.node : contact.bodyA.node) as? SKSpriteNode else {
+            return
+        }
+
+        // Only land if falling
+        if player.physicsBody!.velocity.dy <= 0 {
+
+            let platformTop = platform.position.y + (platform.frame.height / 2)
+            let playerBottom = player.position.y - (player.frame.height / 2)
+
+            // Prevent snapping from below
+            if playerBottom >= platformTop - 10 {
+
+                player.position.y = platformTop + (player.frame.height / 2)
+
+                player.physicsBody?.velocity.dy = 0
+                player.physicsBody?.applyImpulse(CGVector(dx: 0, dy: 300))
+            }
+        }
+    }
+
     override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent?) {
-        for t in touches { self.touchMoved(toPoint: t.location(in: self)) }
+        if let touch = touches.first {
+            let location = touch.location(in: self)
+            player.position.x = location.x
+        }
     }
-    
-    override func touchesEnded(_ touches: Set<UITouch>, with event: UIEvent?) {
-        for t in touches { self.touchUp(atPoint: t.location(in: self)) }
-    }
-    
-    override func touchesCancelled(_ touches: Set<UITouch>, with event: UIEvent?) {
-        for t in touches { self.touchUp(atPoint: t.location(in: self)) }
-    }
-    
-    
+
     override func update(_ currentTime: TimeInterval) {
-        // Called before each frame is rendered
+
+        // One-way platform logic
+        if player.physicsBody!.velocity.dy > 0 {
+            player.physicsBody?.collisionBitMask = 0
+        } else {
+            player.physicsBody?.collisionBitMask = PhysicsCategory.platform
+        }
+
+        // Camera follow (move world, NOT player)
+        if player.position.y > frame.midY {
+
+            let diff = player.position.y - frame.midY
+
+            for node in children {
+                if node != player {
+                    node.position.y -= diff
+                }
+            }
+
+            lastPlatformY -= diff
+        }
+
+        // Spawn new platforms
+        if lastPlatformY < player.position.y + frame.height {
+            spawnPlatform()
+        }
+
+        // Screen wrap (left/right)
+        if player.position.x < 0 {
+            player.position.x = frame.width
+        } else if player.position.x > frame.width {
+            player.position.x = 0
+        }
     }
 }

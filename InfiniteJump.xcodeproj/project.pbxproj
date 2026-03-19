@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		5BE9CC862F5FC04000886AEB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CC852F5FC04000886AEB /* AppDelegate.swift */; };
-		5BE9CC882F5FC04000886AEB /* GameScene.sks in Resources */ = {isa = PBXBuildFile; fileRef = 5BE9CC872F5FC04000886AEB /* GameScene.sks */; };
 		5BE9CC8A2F5FC04000886AEB /* Actions.sks in Resources */ = {isa = PBXBuildFile; fileRef = 5BE9CC892F5FC04000886AEB /* Actions.sks */; };
 		5BE9CC8C2F5FC04000886AEB /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CC8B2F5FC04000886AEB /* GameScene.swift */; };
 		5BE9CC8E2F5FC04000886AEB /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BE9CC8D2F5FC04000886AEB /* GameViewController.swift */; };
@@ -40,7 +39,6 @@
 /* Begin PBXFileReference section */
 		5BE9CC822F5FC04000886AEB /* InfiniteJump.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InfiniteJump.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5BE9CC852F5FC04000886AEB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		5BE9CC872F5FC04000886AEB /* GameScene.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = GameScene.sks; sourceTree = "<group>"; };
 		5BE9CC892F5FC04000886AEB /* Actions.sks */ = {isa = PBXFileReference; lastKnownFileType = file.sks; path = Actions.sks; sourceTree = "<group>"; };
 		5BE9CC8B2F5FC04000886AEB /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
 		5BE9CC8D2F5FC04000886AEB /* GameViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
@@ -103,7 +101,6 @@
 			isa = PBXGroup;
 			children = (
 				5BE9CC852F5FC04000886AEB /* AppDelegate.swift */,
-				5BE9CC872F5FC04000886AEB /* GameScene.sks */,
 				5BE9CC892F5FC04000886AEB /* Actions.sks */,
 				5BE9CC8B2F5FC04000886AEB /* GameScene.swift */,
 				5BE9CC8D2F5FC04000886AEB /* GameViewController.swift */,
@@ -236,7 +233,6 @@
 			buildActionMask = 2147483647;
 			files = (
 				5BE9CC912F5FC04000886AEB /* Main.storyboard in Resources */,
-				5BE9CC882F5FC04000886AEB /* GameScene.sks in Resources */,
 				5BE9CC932F5FC04400886AEB /* Assets.xcassets in Resources */,
 				5BE9CC962F5FC04400886AEB /* LaunchScreen.storyboard in Resources */,
 				5BE9CC8A2F5FC04000886AEB /* Actions.sks in Resources */,
@@ -448,6 +444,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P75D6897TP;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.arcade-games";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -476,6 +473,7 @@
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P75D6897TP;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.arcade-games";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
